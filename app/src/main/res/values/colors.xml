@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="countdown_primary">#FF6C37</color>
+    <color name="countdown_primary_dark">#CC552D</color>
+    <color name="countdown_primary_light">#FF8A50</color>
+    <color name="countdown_accent">#FFB74D</color>
+    <color name="countdown_background">#FAFAFA</color>
+    <color name="countdown_surface">#FFFFFF</color>
+    <color name="countdown_card_light">#FFFFFF</color>
+    <color name="countdown_card_dark">#1E1E2E</color>
+    <color name="countdown_text_primary">#1A1A2E</color>
+    <color name="countdown_text_secondary">#6C6C80</color>
+    <color name="countdown_year">#9E9E9E</color>
+    <color name="countdown_day">#1A1A2E</color>
+    <color name="countdown_remain">#FF6C37</color>
+</resources>

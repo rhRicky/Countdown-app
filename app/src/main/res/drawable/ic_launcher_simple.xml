@@ -1,0 +1,131 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- 日历图标 -->
+    <!-- 背景圆 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.2"
+        android:pathData="M54,54m-30,0a30,30 0,1 1,60 0a30,30 0,1 1,-60 0"/>
+
+    <!-- 日历主体 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="
+            M30,28
+            L30,80
+            Q30,82 32,82
+            L76,82
+            Q78,82 78,80
+            L78,28
+            Z"/>
+
+    <!-- 日历顶部横条 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="
+            M26,24
+            L82,24
+            Q84,24 84,26
+            L84,30
+            Q84,32 82,32
+            L26,32
+            Q24,32 24,30
+            L24,26
+            Q24,24 26,24
+            Z"/>
+
+    <!-- 左钉 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="
+            M32,22
+            A4,4 0,1 1,40 22
+            A4,4 0,1 1,32 22
+            Z"/>
+
+    <!-- 右钉 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="
+            M68,22
+            A4,4 0,1 1,76 22
+            A4,4 0,1 1,68 22
+            Z"/>
+
+    <!-- 日历横线 -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.5"
+        android:strokeAlpha="0.6"
+        android:pathData="
+            M30,40
+            L78,40"/>
+
+    <!-- 中间横线 -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.5"
+        android:strokeAlpha="0.6"
+        android:pathData="
+            M30,50
+            L78,50"/>
+
+    <!-- 底部横线 -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.5"
+        android:strokeAlpha="0.6"
+        android:pathData="
+            M30,60
+            L78,60"/>
+
+    <!-- 中间的 "D" 字母（Day） -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="
+            M48,46
+            Q48,46 52,46
+            Q58,46 58,54
+            Q58,62 52,62
+            Q48,62 48,62
+            Z"/>
+
+    <!-- 数字 100（倒计时的典型数字） -->
+    <path
+        android:fillColor="#FFB74D"
+        android:pathData="
+            M50,64
+            Q50,64 52,64
+            L52,76
+            L50,76
+            Z"/>
+
+    <path
+        android:fillColor="#FFB74D"
+        android:pathData="
+            M55,64
+            Q55,64 58,64
+            Q62,64 62,70
+            Q62,76 58,76
+            Q55,76 55,76
+            Z
+            M57,66
+            L57,74
+            Q59,74 59,70
+            Q59,66 57,66
+            Z"/>
+
+    <path
+        android:fillColor="#FFB74D"
+        android:pathData="
+            M64,64
+            L68,64
+            L68,76
+            L64,76
+            Z"/>
+
+</vector>
